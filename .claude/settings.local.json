@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem -Path \"c:\\\\Users\\\\marce\\\\OneDrive\\\\Documentos\\\\Proyectos\\\\inventario\" -Recurse -File | Select-Object @{N='Path';E={$_.FullName.Replace\\('c:\\\\Users\\\\marce\\\\OneDrive\\\\Documentos\\\\Proyectos\\\\inventario\\\\',''\\)}} | Sort-Object Path)"
+    ]
+  }
+}
